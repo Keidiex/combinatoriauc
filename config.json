@@ -1,11 +1,11 @@
 {
   "semestre": "2026-2",
-  "ramos": ["MAT1620", "QIM100E", "IIC2343", "IIC2233", "IIC2026"],
+  "ramos": [],
   "prioridad_bloques": {
     "CLAS": "obligatorio",
-    "TAL": "preferido",
-    "LAB": "preferido",
-    "AYU": "da_igual"
+    "TAL": "obligatorio",
+    "LAB": "obligatorio",
+    "AYU": "obligatorio"
   },
   "prioridad_ramo_bloque": {},
   "profesores_preferidos": [],
