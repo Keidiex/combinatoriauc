@@ -1,0 +1,1926 @@
+[
+  {
+    "semestre": "2026-2",
+    "nrc": "18985",
+    "sigla": "IIC2026",
+    "seccion": 1,
+    "nombre": "Visualización de Información",
+    "profesor": "Bellino Alessio",
+    "campus": "San Joaquín",
+    "escuela": "Ingeniería",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 100,
+      "disponibles": 18
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "M",
+            2
+          ],
+          [
+            "J",
+            2
+          ]
+        ],
+        "sala": "AL1",
+        "raw": "M-J:2"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "V",
+            4
+          ]
+        ],
+        "sala": "B12",
+        "raw": "V:4"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "12431",
+    "sigla": "IIC2233",
+    "seccion": 1,
+    "nombre": "Programación Avanzada",
+    "profesor": "Middleton Jaime",
+    "campus": "San Joaquín",
+    "escuela": "Ingeniería",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 100,
+      "disponibles": 33
+    },
+    "bloques": [
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            4
+          ]
+        ],
+        "sala": "AE102",
+        "raw": "M:4"
+      },
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "J",
+            5
+          ],
+          [
+            "J",
+            6
+          ]
+        ],
+        "sala": "BC24",
+        "raw": "J:5,6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "15428",
+    "sigla": "IIC2233",
+    "seccion": 2,
+    "nombre": "Programación Avanzada",
+    "profesor": "Ladrón de Guevara Rocío",
+    "campus": "San Joaquín",
+    "escuela": "Ingeniería",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 100,
+      "disponibles": 53
+    },
+    "bloques": [
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            4
+          ]
+        ],
+        "sala": "B13",
+        "raw": "M:4"
+      },
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "J",
+            5
+          ],
+          [
+            "J",
+            6
+          ]
+        ],
+        "sala": "AE102",
+        "raw": "J:5,6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "18177",
+    "sigla": "IIC2233",
+    "seccion": 3,
+    "nombre": "Programación Avanzada",
+    "profesor": "López Antonio",
+    "campus": "San Joaquín",
+    "escuela": "Ingeniería",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 100,
+      "disponibles": 27
+    },
+    "bloques": [
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            5
+          ]
+        ],
+        "sala": "B13",
+        "raw": "M:5"
+      },
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "J",
+            5
+          ],
+          [
+            "J",
+            6
+          ]
+        ],
+        "sala": "CS204",
+        "raw": "J:5,6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "25239",
+    "sigla": "IIC2233",
+    "seccion": 4,
+    "nombre": "Programación Avanzada",
+    "profesor": "Vidal Tamara",
+    "campus": "San Joaquín",
+    "escuela": "Ingeniería",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 100,
+      "disponibles": 20
+    },
+    "bloques": [
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            5
+          ]
+        ],
+        "sala": "B11",
+        "raw": "M:5"
+      },
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "J",
+            5
+          ],
+          [
+            "J",
+            6
+          ]
+        ],
+        "sala": "AE001",
+        "raw": "J:5,6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "29652",
+    "sigla": "IIC2233",
+    "seccion": 5,
+    "nombre": "Programación Avanzada",
+    "profesor": "Concha Daniela",
+    "campus": "San Joaquín",
+    "escuela": "Ingeniería",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 100,
+      "disponibles": 20
+    },
+    "bloques": [
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "AE105",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "J",
+            5
+          ],
+          [
+            "J",
+            6
+          ]
+        ],
+        "sala": "AE107",
+        "raw": "J:5,6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "12462",
+    "sigla": "IIC2343",
+    "seccion": 1,
+    "nombre": "Arquitectura de Computadores",
+    "profesor": "Valenzuela Felipe",
+    "campus": "San Joaquín",
+    "escuela": "Ingeniería",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": false,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 80,
+      "disponibles": 40
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "M",
+            1
+          ],
+          [
+            "J",
+            1
+          ]
+        ],
+        "sala": "A6",
+        "raw": "M-J:1"
+      },
+      {
+        "tipo": "TAL",
+        "modulos": [
+          [
+            "M",
+            5
+          ],
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "M:5,6"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "J",
+            5
+          ]
+        ],
+        "sala": "A1",
+        "raw": "J:5"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "27150",
+    "sigla": "IIC2343",
+    "seccion": 2,
+    "nombre": "Arquitectura de Computadores",
+    "profesor": "Contreras Germán",
+    "campus": "San Joaquín",
+    "escuela": "Ingeniería",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": false,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 80,
+      "disponibles": 8
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            1
+          ],
+          [
+            "W",
+            1
+          ]
+        ],
+        "sala": "A4",
+        "raw": "L-W:1"
+      },
+      {
+        "tipo": "TAL",
+        "modulos": [
+          [
+            "W",
+            5
+          ],
+          [
+            "W",
+            6
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "W:5,6"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "J",
+            5
+          ]
+        ],
+        "sala": "A1",
+        "raw": "J:5"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14182",
+    "sigla": "MAT1620",
+    "seccion": 1,
+    "nombre": "Cálculo II",
+    "profesor": "Barrios Francisco , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 110,
+      "disponibles": 11
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            4
+          ],
+          [
+            "W",
+            4
+          ],
+          [
+            "V",
+            4
+          ]
+        ],
+        "sala": "A5",
+        "raw": "L-W-V:4"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "AE202",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            2
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:2"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14178",
+    "sigla": "MAT1620",
+    "seccion": 2,
+    "nombre": "Cálculo II",
+    "profesor": "Barrios Francisco , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 86,
+      "disponibles": 5
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            4
+          ],
+          [
+            "W",
+            4
+          ],
+          [
+            "V",
+            4
+          ]
+        ],
+        "sala": "A5",
+        "raw": "L-W-V:4"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "B17",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            2
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:2"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14174",
+    "sigla": "MAT1620",
+    "seccion": 3,
+    "nombre": "Cálculo II",
+    "profesor": "Zegarra Luis , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 111,
+      "disponibles": 13
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            4
+          ],
+          [
+            "W",
+            4
+          ],
+          [
+            "V",
+            4
+          ]
+        ],
+        "sala": "A1",
+        "raw": "L-W-V:4"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "L",
+            6
+          ]
+        ],
+        "sala": "B23",
+        "raw": "L:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            3
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14163",
+    "sigla": "MAT1620",
+    "seccion": 4,
+    "nombre": "Cálculo II",
+    "profesor": "Zegarra Luis , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 85,
+      "disponibles": 2
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            4
+          ],
+          [
+            "W",
+            4
+          ],
+          [
+            "V",
+            4
+          ]
+        ],
+        "sala": "A1",
+        "raw": "L-W-V:4"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "L",
+            6
+          ]
+        ],
+        "sala": "E10",
+        "raw": "L:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            3
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14170",
+    "sigla": "MAT1620",
+    "seccion": 5,
+    "nombre": "Cálculo II",
+    "profesor": "Velozo Anibal , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 115,
+      "disponibles": 5
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            3
+          ],
+          [
+            "W",
+            3
+          ],
+          [
+            "V",
+            3
+          ]
+        ],
+        "sala": "AUD_AP",
+        "raw": "L-W-V:3"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "B23",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            2
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:2"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14166",
+    "sigla": "MAT1620",
+    "seccion": 6,
+    "nombre": "Cálculo II",
+    "profesor": "Velozo Anibal , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 85,
+      "disponibles": 6
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            3
+          ],
+          [
+            "W",
+            3
+          ],
+          [
+            "V",
+            3
+          ]
+        ],
+        "sala": "AUD_AP",
+        "raw": "L-W-V:3"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "B18",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            2
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:2"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "11704",
+    "sigla": "MAT1620",
+    "seccion": 7,
+    "nombre": "Cálculo II",
+    "profesor": "Rivera Wolfgang , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 111,
+      "disponibles": 7
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            3
+          ],
+          [
+            "W",
+            3
+          ],
+          [
+            "V",
+            3
+          ]
+        ],
+        "sala": "A3",
+        "raw": "L-W-V:3"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "L",
+            6
+          ]
+        ],
+        "sala": "BC24",
+        "raw": "L:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            3
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "11684",
+    "sigla": "MAT1620",
+    "seccion": 8,
+    "nombre": "Cálculo II",
+    "profesor": "Rivera Wolfgang , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 87,
+      "disponibles": 1
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            3
+          ],
+          [
+            "W",
+            3
+          ],
+          [
+            "V",
+            3
+          ]
+        ],
+        "sala": "A3",
+        "raw": "L-W-V:3"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "L",
+            6
+          ]
+        ],
+        "sala": "B17",
+        "raw": "L:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            3
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14159",
+    "sigla": "MAT1620",
+    "seccion": 9,
+    "nombre": "Cálculo II",
+    "profesor": "Chuaqui Martin , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 103,
+      "disponibles": 9
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            2
+          ],
+          [
+            "W",
+            2
+          ],
+          [
+            "V",
+            2
+          ]
+        ],
+        "sala": "M1",
+        "raw": "L-W-V:2"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "B12",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            2
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:2"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14185",
+    "sigla": "MAT1620",
+    "seccion": 10,
+    "nombre": "Cálculo II",
+    "profesor": "Chuaqui Martin , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 76,
+      "disponibles": 15
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            2
+          ],
+          [
+            "W",
+            2
+          ],
+          [
+            "V",
+            2
+          ]
+        ],
+        "sala": "M1",
+        "raw": "L-W-V:2"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "D305",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            2
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:2"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14195",
+    "sigla": "MAT1620",
+    "seccion": 11,
+    "nombre": "Cálculo II",
+    "profesor": "Rivera Yazmin , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 114,
+      "disponibles": 18
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            2
+          ],
+          [
+            "W",
+            2
+          ]
+        ],
+        "sala": "AUD_AP",
+        "raw": "L-W:2"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "V",
+            5
+          ]
+        ],
+        "sala": "ALT",
+        "raw": "V:5"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "V",
+            6
+          ]
+        ],
+        "sala": "AE201",
+        "raw": "V:6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "14191",
+    "sigla": "MAT1620",
+    "seccion": 12,
+    "nombre": "Cálculo II",
+    "profesor": "Rivera Yazmin , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 85,
+      "disponibles": 10
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            2
+          ],
+          [
+            "W",
+            2
+          ]
+        ],
+        "sala": "AUD_AP",
+        "raw": "L-W:2"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "V",
+            5
+          ]
+        ],
+        "sala": "ALT",
+        "raw": "V:5"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "V",
+            6
+          ]
+        ],
+        "sala": "AE003",
+        "raw": "V:6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "20828",
+    "sigla": "MAT1620",
+    "seccion": 13,
+    "nombre": "Cálculo II",
+    "profesor": "Chacón Oscar , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 83,
+      "disponibles": 11
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            4
+          ],
+          [
+            "W",
+            4
+          ],
+          [
+            "V",
+            4
+          ]
+        ],
+        "sala": "M2",
+        "raw": "L-W-V:4"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            4
+          ]
+        ],
+        "sala": "N7",
+        "raw": "M:4"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            3
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "20829",
+    "sigla": "MAT1620",
+    "seccion": 14,
+    "nombre": "Cálculo II",
+    "profesor": "Chacón Oscar , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 96,
+      "disponibles": 9
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            4
+          ],
+          [
+            "W",
+            4
+          ],
+          [
+            "V",
+            4
+          ]
+        ],
+        "sala": "M2",
+        "raw": "L-W-V:4"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            4
+          ]
+        ],
+        "sala": "CS204",
+        "raw": "M:4"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            3
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "J:3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "20832",
+    "sigla": "MAT1620",
+    "seccion": 15,
+    "nombre": "Cálculo II",
+    "profesor": "Maturana Hugo , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 110,
+      "disponibles": 10
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            5
+          ],
+          [
+            "W",
+            5
+          ],
+          [
+            "V",
+            5
+          ]
+        ],
+        "sala": "A1",
+        "raw": "L-W-V:5"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "V",
+            6
+          ]
+        ],
+        "sala": "AE202",
+        "raw": "V:6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "20833",
+    "sigla": "MAT1620",
+    "seccion": 16,
+    "nombre": "Cálculo II",
+    "profesor": "Maturana Hugo , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 87,
+      "disponibles": 16
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            5
+          ],
+          [
+            "W",
+            5
+          ],
+          [
+            "V",
+            5
+          ]
+        ],
+        "sala": "A1",
+        "raw": "L-W-V:5"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "V",
+            6
+          ]
+        ],
+        "sala": "AE105",
+        "raw": "V:6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "24332",
+    "sigla": "MAT1620",
+    "seccion": 17,
+    "nombre": "Cálculo II",
+    "profesor": "González Cristian , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 115,
+      "disponibles": 14
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            5
+          ],
+          [
+            "W",
+            5
+          ],
+          [
+            "V",
+            5
+          ]
+        ],
+        "sala": "A7",
+        "raw": "L-W-V:5"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "V",
+            6
+          ]
+        ],
+        "sala": "AE004",
+        "raw": "V:6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "24333",
+    "sigla": "MAT1620",
+    "seccion": 18,
+    "nombre": "Cálculo II",
+    "profesor": "González Cristian , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 93,
+      "disponibles": 14
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            5
+          ],
+          [
+            "W",
+            5
+          ],
+          [
+            "V",
+            5
+          ]
+        ],
+        "sala": "A7",
+        "raw": "L-W-V:5"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "SIN SALA",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "V",
+            6
+          ]
+        ],
+        "sala": "AE203",
+        "raw": "V:6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "35311",
+    "sigla": "MAT1620",
+    "seccion": 19,
+    "nombre": "Cálculo II",
+    "profesor": "Vásquez Esteban , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 44,
+      "disponibles": 11
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            2
+          ],
+          [
+            "W",
+            2
+          ],
+          [
+            "V",
+            2
+          ]
+        ],
+        "sala": "AP501",
+        "raw": "L-W-V:2"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            6
+          ]
+        ],
+        "sala": "E17",
+        "raw": "M:6"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            2
+          ]
+        ],
+        "sala": "C301",
+        "raw": "J:2"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "35312",
+    "sigla": "MAT1620",
+    "seccion": 20,
+    "nombre": "Cálculo II",
+    "profesor": "Sánchez Camilo , Vidal Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Matemáticas",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": true,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 58,
+      "disponibles": 2
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            4
+          ],
+          [
+            "W",
+            4
+          ],
+          [
+            "V",
+            4
+          ]
+        ],
+        "sala": "AL3",
+        "raw": "L-W-V:4"
+      },
+      {
+        "tipo": "AYU",
+        "modulos": [
+          [
+            "M",
+            4
+          ]
+        ],
+        "sala": "C307",
+        "raw": "M:4"
+      },
+      {
+        "tipo": "LAB",
+        "modulos": [
+          [
+            "J",
+            3
+          ]
+        ],
+        "sala": "AP003",
+        "raw": "J:3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "23598",
+    "sigla": "QIM100E",
+    "seccion": 1,
+    "nombre": "Química para Ingeniería",
+    "profesor": "Saldias Cesar , Reyes Jael",
+    "campus": "San Joaquín",
+    "escuela": "Química",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": false,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 90,
+      "disponibles": 55
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "M",
+            2
+          ],
+          [
+            "M",
+            3
+          ],
+          [
+            "J",
+            2
+          ],
+          [
+            "J",
+            3
+          ]
+        ],
+        "sala": "AM1",
+        "raw": "M-J:2,3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "33578",
+    "sigla": "QIM100E",
+    "seccion": 2,
+    "nombre": "Química para Ingeniería",
+    "profesor": "Díaz Daniel",
+    "campus": "San Joaquín",
+    "escuela": "Química",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": false,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 50,
+      "disponibles": 34
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "M",
+            2
+          ],
+          [
+            "M",
+            3
+          ],
+          [
+            "J",
+            2
+          ],
+          [
+            "J",
+            3
+          ]
+        ],
+        "sala": "AM3",
+        "raw": "M-J:2,3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "34391",
+    "sigla": "QIM100E",
+    "seccion": 3,
+    "nombre": "Química para Ingeniería",
+    "profesor": "Leiva Eduardo",
+    "campus": "San Joaquín",
+    "escuela": "Química",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": false,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 93,
+      "disponibles": 1
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            1
+          ],
+          [
+            "L",
+            2
+          ],
+          [
+            "W",
+            1
+          ],
+          [
+            "W",
+            2
+          ]
+        ],
+        "sala": "D101",
+        "raw": "L-W:1,2"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "34392",
+    "sigla": "QIM100E",
+    "seccion": 4,
+    "nombre": "Química para Ingeniería",
+    "profesor": "Montecinos Rodrigo",
+    "campus": "San Joaquín",
+    "escuela": "Química",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": false,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 92,
+      "disponibles": 0
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "L",
+            2
+          ],
+          [
+            "L",
+            3
+          ],
+          [
+            "W",
+            2
+          ],
+          [
+            "W",
+            3
+          ]
+        ],
+        "sala": "D203",
+        "raw": "L-W:2,3"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "34393",
+    "sigla": "QIM100E",
+    "seccion": 5,
+    "nombre": "Química para Ingeniería",
+    "profesor": "Reyes Jael",
+    "campus": "San Joaquín",
+    "escuela": "Química",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": false,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 90,
+      "disponibles": 0
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "M",
+            5
+          ],
+          [
+            "M",
+            6
+          ],
+          [
+            "J",
+            5
+          ],
+          [
+            "J",
+            6
+          ]
+        ],
+        "sala": "D203",
+        "raw": "M-J:5,6"
+      }
+    ]
+  },
+  {
+    "semestre": "2026-2",
+    "nrc": "34394",
+    "sigla": "QIM100E",
+    "seccion": 6,
+    "nombre": "Química para Ingeniería",
+    "profesor": "Cabrera Alan , Castillo Rodrigo , Saavedra Jorge",
+    "campus": "San Joaquín",
+    "escuela": "Química",
+    "creditos": 10,
+    "formato": "Presencial",
+    "permite_retiro": false,
+    "en_ingles": false,
+    "requiere_aprob_especial": false,
+    "vacantes": {
+      "total": 91,
+      "disponibles": 32
+    },
+    "bloques": [
+      {
+        "tipo": "CLAS",
+        "modulos": [
+          [
+            "M",
+            5
+          ],
+          [
+            "M",
+            6
+          ],
+          [
+            "J",
+            5
+          ],
+          [
+            "J",
+            6
+          ]
+        ],
+        "sala": "AP302",
+        "raw": "M-J:5,6"
+      }
+    ]
+  }
+]
