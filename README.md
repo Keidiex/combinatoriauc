@@ -1,10 +1,10 @@
 # Calculador de Horarios UC
 
-[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://combinatoriauc.streamlit.app/)
+[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]
 
 Aplicación web para armar y filtrar combinaciones de horarios sin topes de módulos ni evaluaciones utilizando la oferta académica de Buscacursos UC.
 
-**[Ir directo al Combinador de Horarios UC](https://combinatoriauc.streamlit.app/)**
+**[APRETA AQUI PARA ABRIRLO](https://combinatoriauc.streamlit.app/)**
 
 ---
 
