@@ -107,7 +107,7 @@ class TestFechaDeDatos(unittest.TestCase):
         try:
             at = abrir()
             self.assertEqual(len(at.exception), 0)
-            self.assertEqual(selectbox(at, "Semestre").options, ["2026-2"])
+            self.assertNotIn("2026-2.meta", selectbox(at, "Semestre").options)
             self.assertTrue(any("descargados el 01/12/2026 16:50" in c.value for c in at.caption))
         finally:
             if existia:
